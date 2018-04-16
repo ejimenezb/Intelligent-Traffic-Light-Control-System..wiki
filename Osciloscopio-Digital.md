@@ -2,7 +2,7 @@
 
 * [Código del Osciloscopio](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Python%20Code/ITS/OsciloscopioTimeReal.py)
 
-* [Adquisición de señales analógicas](adquisición-de-señales-analógicas )
+* [Adquisición de señales analógicas](#adquisición-de-señales-analógicas)
 
 ## Adquisición de señales analógicas 
 
