@@ -91,6 +91,8 @@ El algoritmo de identificación de vehículos consiste en encontrar los valores 
 
 El histograma de cada vehículo presenta su huella digital respectiva.
 
+Link: del video del caso ideal
+
 # Análisis y medidas realizadas en casos reales:
 
 Comenzamos resaltando que unas de las debilidades presentes en el algoritmo de identificación son los picos negativos o caídas de voltajes que se acerquen al nivel de referencia, ya que causan distorsión en el espacio de tiempo (en muestras) donde se identifican los vehículos. Estas caídas de voltaje en los casos reales son muy frecuentes, por lo que vamos a ver la solución implementada.
@@ -114,7 +116,7 @@ En color rojo se marca el voltaje de referencia de los carros y en color verde e
 ## Señal de Camioneta pre-modificación 
 
 * Camioneta sin modificación:
-Foto
+![]()
 
 Se puede observar como la camioneta marca dos picos de gran medida hacia abajo causando discontinuidad con la silueta de este. Este fenómeno es debido a la presencia de los vidrios del vehículo, ya que el infrarrojo no detecta la distancia con el vidrio, si no que este es desviado y atravesado por causas de reflexión y refracción con el vidrio, por lo que distorsiona la silueta mostrando una medida de distancia falsa con la superficie.
 
@@ -147,7 +149,8 @@ También se puede observar que el valor pico de voltaje que presenta la camionet
 ## Señal de Camioneta post-modificación
 
 * Camioneta modificada:
-Foto
+
+![]()
 
 La modificación realizada fue recubrir la silueta superior del vehículo con una superficie que reflejara mejor el infrarrojo, por lo que se recubrió de un papel blanco y así obtener una silueta digital captada por el infrarrojo mas precisa del vehículo.
 
@@ -187,29 +190,29 @@ A continuación de manera análoga se realiza el mismo análisis con el carro y 
 
 * Silueta del Carro:
 
-![]()
+![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/Analisis%20de%20se%C3%B1ales/Carros/Carro/Antes/Carro_1_antes.png)
 
 En la historia de la señal en 20 segundos se puede observar la caída de potencial que tuvo el pico al atravesar los vidrios.
 
-![]()
+![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/Analisis%20de%20se%C3%B1ales/Carros/Carro/Antes/figure_2.png)
 
 Se puede observar que el valor pico de voltaje que presenta la camioneta esta aproximadamente en 2.7v.
 
 * Señal filtrada por los sensores:
 
-![]()
+![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/Analisis%20de%20se%C3%B1ales/Carros/Carro/Antes/figure_4.png)
 
 * Histograma de la señal filtrada por los sensores:
 
-![]()
+![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/Analisis%20de%20se%C3%B1ales/Carros/Carro/Antes/figure_5.png)
 
 * Detección de Carro:
 
-![]()
+![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/Analisis%20de%20se%C3%B1ales/Carros/Carro/Antes/figure_8.png)
 
 * Histograma del Carro:
 
-![]()
+![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/Analisis%20de%20se%C3%B1ales/Carros/Carro/Antes/figure_9.png)
 
 
 ## Señal de Carro post-modificación
@@ -222,33 +225,33 @@ La modificación realizada fue recubrir la silueta superior del vehículo con un
 
 * Silueta del Carro:
 
-![]()
+![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/Analisis%20de%20se%C3%B1ales/Carros/Carro/Despues/Carro_despues.png)
 
 La silueta del Carro es mucho mas apreciable ahora, ya que el infrarrojo detecta con mucha mas precisión.
 
 En la historia de la señal en 20 segundos se observa como disminuyo en gran escala la magnitud de la caída de voltaje, presentando una señal mas cercana a lo real.
 
-![]()
+![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/Analisis%20de%20se%C3%B1ales/Carros/Carro/Despues/Carro_historia.png)
 
 También se puede observar ahora con mas claridad que el valor pico de voltaje que presenta la camioneta esta aproximadamente en 2.5v al realizar la modificación.
 
 * Señal filtrada por los sensores:
 
-![]()
+![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/Analisis%20de%20se%C3%B1ales/Carros/Carro/Despues/carro_senal_captada_sensores.png)
 
 * Histograma de la señal filtrada por los sensores:
 
-![]()
+![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/Analisis%20de%20se%C3%B1ales/Carros/Carro/Despues/Carro_hist_senal_captada_sensores.png)
 
 * Detección de carro:
 
-![]()
+![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/Analisis%20de%20se%C3%B1ales/Carros/Carro/Despues/Carro_detectado.png)
 
 La huella digital del carro presente por el histograma se observa de una manera mas clara ahora.
 
 * Histograma del carro:
 
-![]()
+![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/Analisis%20de%20se%C3%B1ales/Carros/Carro/Despues/Hist_carro_detectado.png)
 
 # Señales captadas por los ultrasonidos
 
@@ -256,9 +259,13 @@ El periodo de muestreo es de 50ms, ya que se tiene un delay en el caso de retras
 
 * Montaje de los ultrasonidos:
 
-![]()
+![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/Analisis%20de%20se%C3%B1ales/Montaje%20Sensores/Ultrasonido/IMAG1202.jpg)
 
-![]()
+Los sensores ultrasonidos se encuentran en la cima de la pendiente para poder captar la cola de vehículos.
+
+![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/Analisis%20de%20se%C3%B1ales/Montaje%20Sensores/Ultrasonido/IMAG1211.jpg)
+
+![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/Analisis%20de%20se%C3%B1ales/Montaje%20Sensores/Ultrasonido/IMAG1212.jpg)
 
 La señal captada por el ultrasonido es pre-procesada en el microcontrolador y este envía por serial una constante, la cual si es dividida entre 4.2 obtenemos distancia. De esta forma obtenemos a que distancia se encuentran los vehículos del ultra sonido y así determinamos la cola. Entre mas cerca sen encuentren los vehículos de este hay mayor cola. Por lo que se determino 4 niveles de cola, ya que podían haber máximo por espacio 4 vehículos.
 
@@ -266,7 +273,7 @@ La señal captada por el ultrasonido es pre-procesada en el microcontrolador y e
 
 * Montaje de los sensores digitales:
 
-![]()
+![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/Analisis%20de%20se%C3%B1ales/Montaje%20Sensores/Infrarrojos/IMAG1203.jpg)
 
 Los sensores digitales detectan si hay algún objeto interrumpiendo la señal entre el foto-diodo y el foto-transistor. Si esto ocurre se produce una diferencia de potencial, por lo que al detectar algún cambio en la referencia de potencial fija entre ellos se detectara el paso de un vehículo.
 
