@@ -2,8 +2,12 @@
 
 El periodo de muestreo es de 10ms, ya que tiempo de paso del vehículo por el infrarrojo es muy corto y este necesita ser muestreado en una gran cantidad de puntos si se quiere percibir su silueta.
 
-Montaje de los infrarrojos:
-Foto
+* Montaje de los infrarrojos:
+![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/Analisis%20de%20se%C3%B1ales/Montaje%20Sensores/Infrarrojos/IMAG1205.jpg)
+
+![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/Analisis%20de%20se%C3%B1ales/Montaje%20Sensores/Infrarrojos/IMAG1204.jpg)
+
+Los infrarrojos se encuentran en la parte superior de las estructuras en madera.
 
 Los infrarrojos se encuentran a una distancia de 12cm con respecto al piso, esto con el fin de encontrarnos en la zona de mayor variación de voltaje de los mismos y así poder observar fácilmente variaciones de voltaje donde se puedan identificar, por estos picos de voltaje, a los vehículos que han pasado. Por otro lado se pueden hacer perfiles de la superficie de los vehículos que están pasando y así visualizar la silueta del mismo. 
 
