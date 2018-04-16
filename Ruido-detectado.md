@@ -4,7 +4,7 @@
  
 * [Ruido](#ruido)
  
-* [Ruido intrínseco](#ruido-intrínseco-del-infrarrojo:)
+* [Ruido intrínseco](#ruido-intrínseco-del-infrarrojo)
 
 # Ruido presente en el infrarrojo 
 
@@ -18,7 +18,7 @@ El color rojo marca el voltaje al cual llega el ruido desconocido antes de recon
 Análisis temporal y frecuencial:
 ![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/Analisis%20de%20ruido/fourier%20ruido.png)
 
-## Ruido intrínseco del infrarrojo:
+## Ruido intrínseco del infrarrojo
 
 Análisis temporal y frecuencial:
 ![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/Analisis%20de%20ruido/fourier%20intrinseco.png)
