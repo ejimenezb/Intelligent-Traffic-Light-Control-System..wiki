@@ -26,6 +26,8 @@ LLENAR
 
 **Recreación de una intersección de vialidad a pequeña escala**
 
+Las inclinaciones dadas a las pistas tienen como objetivo que los vehículos caigan a la misma velocidad, sin que el usuario interfiera en el simulacro.
+
 ![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/wiki_Inicio/Maqueta/IMAG1202.jpg)
 
 ![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/wiki_Inicio/Maqueta/IMAG1208.jpg)
