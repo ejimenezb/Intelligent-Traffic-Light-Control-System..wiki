@@ -7,6 +7,7 @@ Cuenta con la seguridad de cubrir con todos los casos posibles de manipulación 
 Este es el modo que provee la interfaz al encargado de la estación para poder interceder en los semáforos en algún momento dado. El objetivo de esto es poder habilitar el canal si algún ente de prioridad (ambulancia, bomberos, policía etc..) lo requiere.
 
 Luego de efectuar este procedimiento, el encargado deberá volver a colocar el modo automático para que el trafico funcione correctamente.
+
 **Estado Neutro**
 ![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/Interfaz/Modo%20manual/ON/Estado%20Neutro/neutro.png)
 
