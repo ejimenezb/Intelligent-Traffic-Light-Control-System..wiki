@@ -25,7 +25,7 @@ Luego de efectuar este procedimiento, el encargado deberá volver a colocar el m
 **Estado de trancision 01**
 ![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/Interfaz/Modo%20manual/ON/Estado%20T01/edoT01.png)
 
-**Estado de trancision 01**
+**Estado de trancision 10**
 ![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/Interfaz/Modo%20manual/ON/Estado%20T10/edoT10.png)
 
 Link: vídeo de modo manual funcionando con semáforo en la maqueta
