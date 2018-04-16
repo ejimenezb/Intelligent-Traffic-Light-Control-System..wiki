@@ -1,6 +1,6 @@
 # Intelligent Traffic Light Control System.
-![Intersección de semáforos inteligentes](link de foto)
-![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/Analisis%20de%20ruido/Ruido.png)
+![Intersección de semáforos inteligentes](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/wiki_Inicio/Foto_Semaforo/Semaforo.jpg)
+
 ## Intelligent Traffic System (ITS)
 
 El congestionamiento vehicular es un problema que afecta a una enorme cantidad de comunidades y muchas veces es por ineficiencia en la distribución de los tiempos de semáforos, ya que estos no se adaptan a los cambios de tráfico, sino que funcionan independientemente. Con una red inteligente de sensores para el control de tráfico se propone aliviar este conflicto optimizando el tiempo y control de los semáforos en base a los datos adquiridos constantemente sobre el flujo de vehículos en la vía.
@@ -10,7 +10,7 @@ Este problema va más allá de un disgusto por tardar mucho en una colas, estudi
 ## Intersección de Semáforos inteligentes
 Estudiando el caso mas pequeño de control de trafico, nos podemos enfocar en una intersección simple en un solo sentido vehícular.
 
-![Intersección simple](link foto)
+![Intersección simple](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/wiki_Inicio/Foto_Semaforo/interseccion_simple.png)
 
 En este caso se pueden apreciar las variables principales de control de trafico, las dos mas importantes son: 
 
@@ -49,5 +49,5 @@ Se realiza una herramienta digital para poder visualizar y analizar las señales
 ## Interfaz gráfica para controlador de trafico en la estación
 Se presenta una interfaz para el efectivo de seguridad de vialidad que se encontrara presente en la estación, desde donde podrá interceder en los semáforos al momento de ser necesario. Esta interfaz presentara el tiempo de cada semáforo de la intersección, cantidad de carros transcurridos y una variante de la cola presente en el semáforo que este en rojo. En el caso de una emergencia de algún agente de seguridad, este efectivo se vera en la obligación de habilitar las vías mas cortas para llegar a la emergencia de una forma mas optima y eficiente. 
 
-
+![Maqueta de intersección](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/wiki_Inicio/Maqueta/IMAG1202.jpg)
 
