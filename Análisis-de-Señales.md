@@ -11,7 +11,7 @@ Los infrarrojos se encuentran en la parte superior de las estructuras en madera.
 
 Los infrarrojos se encuentran a una distancia de 12cm con respecto al piso, esto con el fin de encontrarnos en la zona de mayor variación de voltaje de los mismos y así poder observar fácilmente variaciones de voltaje donde se puedan identificar, por estos picos de voltaje, a los vehículos que han pasado. Por otro lado se pueden hacer perfiles de la superficie de los vehículos que están pasando y así visualizar la silueta del mismo. 
 
-**Curva de Calibración**
+* Curva de Calibración
 
 ![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/Analisis%20de%20se%C3%B1ales/Curva%20de%20calibracion%20del%20Infrarrojo/Curva_infrarrojo.png)
 
