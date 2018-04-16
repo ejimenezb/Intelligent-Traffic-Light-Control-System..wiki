@@ -1,4 +1,4 @@
-## Señales captadas por los infrarrojos
+# Señales captadas por los infrarrojos
 
 El periodo de muestreo es de 10ms, ya que tiempo de paso del vehículo por el infrarrojo es muy corto y este necesita ser muestreado en una gran cantidad de puntos si se quiere percibir su silueta.
 
@@ -11,7 +11,7 @@ Foto de curva de calibración
 
 Se puede observar en la curva, marcado con color azul, el rango de voltajes y distancias respectivas usadas para el análisis de las señales. Se presenta la pendiente mas inclinada por lo que varia en gran escala el voltaje en pequeñas distancias.
 
-## Caso Ideal
+# Caso Ideal
 Inicialmente se muestra y analiza el caso ideal de detección, donde se ejecuta a través del potenciometro del microcontrolador, con el fin de generar fluctuaciones de voltaje altas, simulando picos de voltaje ocasionados por los vehiculos:
 
 Fluctuación de voltaje causada por el potenciometro:
@@ -42,7 +42,7 @@ Foto
 Histograma de los valores mínimos de los picos: 
 Foto
 
-# Identificación de Vehículos en la gráfica
+## Identificación de Vehículos en la gráfica
 El algoritmo de identificación de vehículos consiste en encontrar los valores mínimos de cada pico en su respectivo valor de muestra y así poder identificar en que muestras se encuentran los picos. Para poder desarrollar este algoritmo tomamos el vector inicial y lo separamos en dos vectores, un vector con los picos y otro con el voltaje de referencia sin los picos. Si analizamos el voltaje de referencia sin los picos encontraremos espacios de tiempo vacíos donde deberían haber estado los picos, en estos espacios de tiempo tomamos como referencia los valores extremos de cada uno, se procede a disminuir 1 muestra el valor máximo de muestras y a aumentar 1 muestra el valor mínimo del rango, de esta forma poder pasar al rango de tiempo previsto en los picos y así saber de manera precisa donde se encuentra el pico seleccionado. Finalmente al haber determinado el pico en la señal de interés, se procede a seccionarlo y clasificarlo como vehículo.
 
 Vehículos identificados:
@@ -53,7 +53,7 @@ Histogramas de los vehículos identificados:
 
 El histograma de cada vehículo presenta su huella digital respectiva.
 
-## Análisis y medidas realizadas en casos reales:
+# Análisis y medidas realizadas en casos reales:
 Comenzamos resaltando que unas de las debilidades presentes en el algoritmo de identificación son los picos negativos o caídas de voltajes que se acerquen al nivel de referencia, ya que causan distorsión en el espacio de tiempo (en muestras) donde se identifican los vehículos. Estas caídas de voltaje en los casos reales son muy frecuentes, por lo que vamos a ver la solución implementada.
 
 Señal de paso de vehículos con picos:
@@ -61,12 +61,16 @@ Foto
 
 La secuencia fue: camioneta, carro, carro, camioneta.
 
+En color rojo se marcan cuadros indicativos de las caídas de voltaje.
+
 Por la gran cantidad de muestras visualmente no se puede apreciar la separación entre ellas, pero si se pueden observar las caídas de voltajes. Por otro lado podemos ver otra secuencia y apreciar las diferencia de voltajes entre las marcas de carros y camionetas:
 Foto
 
 Secuencia: carro, camioneta, carro, camioneta, carro.
 
-# Señal de Camioneta pre-modificación 
+En color rojo se marca el voltaje de referencia de los carros y en color verde el de las camionetas.
+
+## Señal de Camioneta pre-modificación 
 Camioneta sin modificación:
 Foto
 
@@ -92,7 +96,7 @@ Foto
 Histograma de la Camioneta:
 Foto
 
-# Señal de Camioneta post-modificación
+## Señal de Camioneta post-modificación
 Camioneta modificada:
 Foto
 
@@ -124,7 +128,7 @@ Foto
 
 A continuación manera análoga se realiza el mismo análisis con el carro y obteniendo lo siguiente:
 
-# Señal de Carro pre-modificación 
+## Señal de Carro pre-modificación 
 Carro sin modificación:
 Foto
 
@@ -149,14 +153,14 @@ Histograma de la Camioneta:
 Foto
 
 
-# Señal de Carro post-modificación
+## Señal de Carro post-modificación
 Carro modificado:
 Foto
 
 Silueta del Carro:
 Foto
 
-La modificación realizada fue recubrir la silueta superior del vehiculo con una superficie que reflejara mejor el infrarrojo, por lo que se recubrió de un papel blanco y así obtener una silueta digital captada por el infrarrojo mas precisa del vehículo.
+La modificación realizada fue recubrir la silueta superior del vehículo con una superficie que reflejara mejor el infrarrojo, por lo que se recubrió de un papel blanco y así obtener una silueta digital captada por el infrarrojo mas precisa del vehículo.
 
 Silueta del Carro:
 Foto
@@ -182,7 +186,7 @@ La huella digital del carro presente por el histograma se observa de una manera 
 Histograma del carro:
 Foto
 
-## Señales captadas por los ultrasonidos
+# Señales captadas por los ultrasonidos
 
 El periodo de muestreo es de 50ms, ya que se tiene un delay en el caso de retraso del echo de 40ms.
 
@@ -191,7 +195,7 @@ Foto
 
 La señal captada por el ultrasonido es pre-procesada en el microcontrolador y este envía por serial una constante, la cual si es dividida entre 4.2 obtenemos distancia. De esta forma obtenemos a que distancia se encuentran los vehículos del ultra sonido y así determinamos la cola. Entre mas cerca sen encuentren los vehículos de este hay mayor cola. Por lo que se determino 4 niveles de cola, ya que podían haber máximo por espacio 4 vehículos.
 
-## Señales captadas por los sensores digitales:
+# Señales captadas por los sensores digitales:
 
 Montaje de los sensores digitales:
 Foto
