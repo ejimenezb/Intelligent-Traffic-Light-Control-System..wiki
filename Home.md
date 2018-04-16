@@ -41,7 +41,7 @@ Estos sensores se usarían de forma analógica para obtener mayor información d
 
 Un fotodiodo con un foto transistor, juntos, se comportan como un sensor digital captando el paso de vehículos por la vía.
 
-## Osciloscopio digital**
+## Osciloscopio digital
 
 Se realiza una herramienta digital para poder visualizar y analizar las señales obtenidas. De esta forma se pueden realizar análisis de toda la señal obtenida tanto en un periodo de tiempo, como a tiempo real y poder caracterizar errores propios de cada sensor, realizar filtrados digitales, visualizar histogramas, visualizar señales temporales y frecuenciales.
 
@@ -49,5 +49,8 @@ Se realiza una herramienta digital para poder visualizar y analizar las señales
 ## Interfaz gráfica para controlador de trafico en la estación
 Se presenta una interfaz para el efectivo de seguridad de vialidad que se encontrara presente en la estación, desde donde podrá interceder en los semáforos al momento de ser necesario. Esta interfaz presentara el tiempo de cada semáforo de la intersección, cantidad de carros transcurridos y una variante de la cola presente en el semáforo que este en rojo. En el caso de una emergencia de algún agente de seguridad, este efectivo se vera en la obligación de habilitar las vías mas cortas para llegar a la emergencia de una forma mas optima y eficiente. 
 
+## Ejecucion del proyecto
+
 ![Maqueta de intersección](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/wiki_Inicio/Maqueta/IMAG1202.jpg)
 
+![Interfaz de vialidad](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/Interfaz/Modo%20automatico/edo10auto.png)
