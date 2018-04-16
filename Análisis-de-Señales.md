@@ -86,7 +86,7 @@ Foto
 Camioneta modificada:
 Foto
 
-La modificación realizada fue recubrir la silueta superior del vehiculo con una superficie que reflejara mejor el infrarrojo, por lo que se recubrió de un papel blanco y así obtener una silueta digital captada por el infrarrojo mas precisa del vehículo.
+La modificación realizada fue recubrir la silueta superior del vehículo con una superficie que reflejara mejor el infrarrojo, por lo que se recubrió de un papel blanco y así obtener una silueta digital captada por el infrarrojo mas precisa del vehículo.
 
 Silueta de la Camioneta:
 Foto
@@ -96,7 +96,7 @@ La silueta de la camioneta es mucho mas apreciable ahora, ya que el infrarrojo d
 En la historia de la señal en 20 segundos se observa como disminuyo en gran escala la magnitud de la caída de voltaje, presentando una señal mas cercana a lo real.
 Foto
 
-También se puede observar ahora con mas claridad que el valor pico de voltaje que presenta la camioneta esta aproximadamente en 2.7v al realizar la modificacion.
+También se puede observar ahora con mas claridad que el valor pico de voltaje que presenta la camioneta esta aproximadamente en 2.7v al realizar la modificación.
 
 Señal filtrada por los sensores:
 Foto
