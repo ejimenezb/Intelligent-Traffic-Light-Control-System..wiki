@@ -2,9 +2,9 @@
 
 * [Código de la detección de ruido](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Python%20Code/ITS/Ruido/FFT_Ruido.py)
  
-* [Ruido](#ruido)
+* [Ruido por mal muestreo](#ruido)
  
-* [Ruido intrínseco](#ruido-intrínseco-del-infrarrojo)
+* [Ruido intrínseco del infrarrojo](#ruido-intrínseco-del-infrarrojo)
 
 # Ruido presente en el infrarrojo 
 
