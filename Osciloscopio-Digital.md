@@ -3,10 +3,10 @@
 La adquisición de señales analógicas para análisis de su comportamiento en un lenguaje de alto nivel es de gran importancia para la detección en tiempo real y registro de comportamiento de una señal bajo distintas circunstancias. Con este fin se implemento un osciloscopio digital, el cual nos proporciona toda la información necesaria de la señal que esta siendo recibida a través del serial. 
 
 Funcionamiento del Potenciometro y el ADC en las pruebas con el osciloscopio digital:
-Foto
+![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/Osciloscopio%20digital/ADC.png)
 
 Adquisición de señal sinusoidal con variación de frecuencia:
-Foto 
+![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/Osciloscopio%20digital/Moviendo%20frec.png)
 
 ## Protocolo de comunicación
 
