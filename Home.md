@@ -23,7 +23,7 @@ Esto es debido al transito vehícular presente, ya que nunca es constante, si no
 **Intersección de Semáforos inteligentes a escala**
 Podemos visualizar a escala como funcionaria un sistema de control de tráfico en una intersección de semáforos inteligentes. Para ello se agregaran nuevas variables y algunos usos que se pueden incorporar a dicho proyecto para mejorar la vialidad.
 
-EXPLICAR QUE SE USARA UN DEMOQE
+Se usara un microcontrolador DEMOQE para adquirir la señales, preprocesarlas y enviarlas por comunicación serial a un lenguaje de alto nivel "python" en la computadora.
 
 Inicialmente se debe realizar la etapa de acondicionamiento y adquisición de señales, para ello se definen los sensores de a usar para cada semáforo como: un infrarrojo, un ultrasonido y un fotodiodo con un fototransistor. En una intersección simple se presentan dos semáforos, por lo que se necesitan:
 
@@ -41,67 +41,10 @@ Estos sensores se usarían de forma analógica para obtener mayor información d
 
 Un fotodiodo con un foto transistor, juntos, se comportan como un sensor digital captando el paso de vehículos por la vía.
 
-**Circuitos de acondicionamiento de los sensores**
-
-* Regulador de entrada:
-
-LLENAR
-
-* Circuito de protección del DEMOQE:
-
-LLENAR
-
-* Circuito de acondicionamiento del sensor infrarrojo y el sensor ultrasonido:
-
-LLENAR
-
-* Circuito de acondicionamiento de los sensores digitales:
-
-LLENAR
-
-**Visualización a escala través de displays de 7 segmentos**
-
-En el proyecto a escala se puede visualizar en el semáforo las luces correspondientes y tambien los cambios de tiempo del semáforo a través de displays de 7 segmentos donde se muestra el tiempo en rojo o en verde que tendrá el semáforo.
-
-MEJORAR
-
 **Osciloscopio digital**
 
 Se realiza una herramienta digital para poder visualizar y analizar las señales obtenidas. De esta forma se pueden realizar análisis de toda la señal obtenida tanto en un periodo de tiempo, como a tiempo real y poder caracterizar errores propios de cada sensor, realizar filtrados digitales, visualizar histogramas, visualizar señales temporales y frecuenciales.
 
-* Caracterizacion de errores:
-
--Fuente
-
--ADC del DEMOQE
-
--Sensor infrarrojo
-
--Sensor ultrasnido
-
-* Señales Temporales:
-
--Sensor infrarrojo
-
--Sensor ultrasnido
-
-* Espectro en frecuencia:
-
--Sensor infrarrojo
-
--Sensor ultrasnido
-
-* Histogramas:
-
--Sensor infrarrojo (USO)
-
--Sensor Ultrasonido (USO)
-
-* Filtrado digital
-
--Sensor infrarrojo
-
--Sensor ultrasnido
 
 **Interfaz gráfica para controlador de trafico en la estación**
 Se presenta una interfaz para el efectivo de seguridad de vialidad que se encontrara presente en la estación, desde donde podrá interceder en los semáforos al momento de ser necesario. Esta interfaz presentara el tiempo de cada semáforo de la intersección, cantidad de carros transcurridos y una variante de la cola presente en el semáforo que este en rojo. En el caso de una emergencia de algún agente de seguridad, este efectivo se vera en la obligación de habilitar las vías mas cortas para llegar a la emergencia de una forma mas optima y eficiente. 
