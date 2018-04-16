@@ -1,3 +1,11 @@
+# Contenido:
+
+* [Código de la Interfaz Gráfica](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Python%20Code/ITS/Interfaz%20main/Interfaz_serial.py)
+
+* [Modo Manual](#modo-manual)
+
+* [Modo Automático](#modo-automático)
+
 # Estación de observación de la intercepción:
 La interfaz tiene como fin que el funcionario encargado de la estación de vialidad tenga los datos pertinentes para realizar un estudio de trafico de la intercepción y poder interceder en algún momento de emergencia sobre ella si es necesario.
 
@@ -28,7 +36,7 @@ Luego de efectuar este procedimiento, el encargado deberá volver a colocar el m
 
 Link: vídeo de modo manual funcionando con semáforo en la maqueta
 
-## Modo automatico
+## Modo automático
 
 Aquí están algunos de los casos representados en el modo automático, tanto en la maqueta como en la interfaz.
 
