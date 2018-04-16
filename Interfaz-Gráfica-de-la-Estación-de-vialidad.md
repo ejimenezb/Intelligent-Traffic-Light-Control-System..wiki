@@ -8,6 +8,9 @@ Este es el modo que provee la interfaz al encargado de la estación para poder i
 
 Luego de efectuar este procedimiento, el encargado deberá volver a colocar el modo automático para que el trafico funcione correctamente.
 **Estado Neutro**
+![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/Interfaz/Modo%20manual/ON/Estado%20Neutro/neutro.png)
+
+**Estado Neutro**
 ![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./tree/master/Imagenes_Proyecto/Interfaz/Modo%20manual/OFF)
 
 **Estado de Apagado de ambos semáforos**
@@ -18,9 +21,6 @@ Luego de efectuar este procedimiento, el encargado deberá volver a colocar el m
 
 **Estado de Semaforo 1 apagado y Semaforo 2 prendido**
 ![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/Interfaz/Modo%20manual/ON/Estado%2010/s1_on_s2_off.png)
-
-**Estado Neutro**
-![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/Interfaz/Modo%20manual/ON/Estado%20Neutro/neutro.png)
 
 **Estado de trancision 01**
 ![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/Interfaz/Modo%20manual/ON/Estado%20T01/edoT01.png)
