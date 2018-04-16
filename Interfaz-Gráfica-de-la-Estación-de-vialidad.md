@@ -44,4 +44,4 @@ Aquí están algunos de los casos representados en el modo automático, tanto en
 
 Link: vídeo de modo automatico funcionando con semáforo en la maqueta
 
-
+Regresar a [Contenido](#contenido)
