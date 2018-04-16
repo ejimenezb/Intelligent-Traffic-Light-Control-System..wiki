@@ -5,14 +5,114 @@ Foto de curva de calibracion
 
 Se puede observar en la curva, marcado con color azul, el rango de voltajes y distancias respectivas usadas para el análisis de las señales. Se presenta la pendiente mas inclinada por lo que varia en gran escala el voltaje en pequeñas distancias.
 
-Inicialmente se muestra y analiza el caso ideal de detección, donde se ejecuta a través del potenciometro de microcontrolador, con el fin de generar fluctuaciones de voltaje altas, simulando picos de voltaje:
+## Caso Ideal
+
+Inicialmente se muestra y analiza el caso ideal de detección, donde se ejecuta a través del potenciometro del microcontrolador, con el fin de generar fluctuaciones de voltaje altas, simulando picos de voltaje ocasionados por los vehiculos:
 
 Fluctuación de voltaje causada por el potenciometro:
 Foto
 
-Foto de la historia de la señal en 20 segundos de ejecución:
+Historia de la señal en 20 segundos de ejecución:
 Foto
 
 En la imagen anterior se pueden observar las 8 fluctuaciones de voltajes realizadas con el potenciometro mostrando unas curvas casi perfectas que podemos identificar como picos causados por vehículos, para realiza un análisis de primera aproximación.
 
 Podemos usar un histograma y así visualizar mejor donde se encuentran la mayor cantidad de muestras. La referencia en 0 es la que se encuentra con mayor cantidad de muestras, como era de esperarse. Luego se presenta con mayor cantidad de ocurrencia los valores cercanos al pico, ya que es el recorrido que realiza la señal en forma de semiarco en la parte superior y se repite en cada fluctuación de voltaje realizada. 
+
+Histograma de la historia de la señal en los 20 segundos de ejecución:
+Foto
+
+Observando que el valor de referencia no nos aporta nada de importancia para el estudio de la señal, se filtra el voltaje de referencia y nos quedamos con los picos ejecutados. De esta forma se analiza de una manera mas precisa la señal de interés.
+
+Señal de interés:
+Foto
+
+De una manera mas amena se puede observar el histograma de esta señal donde el valor de mayor ocurrencia es el nivel de voltaje donde los picos se mantienen constantes por corto un periodo de tiempo. De resto se observan con mayor detalle los valores de voltaje presentes en los picos.
+
+Por otro lado se observan los valores mínimos de los "picos" con su respectivo histograma:
+
+Valores mínimos de los picos:
+Foto
+
+Histograma de los valores mínimos de los picos: 
+Foto
+
+# Identificación de Vehículos en la gráfica
+
+El algoritmo de identificación de vehículos consiste en encontrar los valores mínimos de cada pico en su respectivo valor de muestra y así poder identificar en que muestras se encuentran los picos. Para poder desarrollar este algoritmo tomamos el vector inicial y lo separamos en dos vectores, un vector con los picos y otro con el voltaje de referencia sin los picos. Si analizamos el voltaje de referencia sin los picos encontraremos espacios de tiempo vacíos donde deberían haber estado los picos, en estos espacios de tiempo tomamos como referencia los valores extremos de cada uno, se procede a disminuir 1 muestra el valor máximo de muestras y a aumentar 1 muestra el valor mínimo del rango, de esta forma poder pasar al rango de tiempo previsto en los picos y así saber de manera precisa donde se encuentra el pico seleccionado. Finalmente al haber determinado el pico en la señal de interés, se procede a seccionarlo y clasificarlo como vehículo.
+
+Vehículos identificados:
+8 Fotos
+
+Histogramas de los vehículos identificados:
+8 Fotos
+
+El histograma de cada vehículo presenta su huella digital respectiva.
+
+## Análisis y medidas realizadas en casos reales:
+
+Comenzamos resaltando que unas de las debilidades presentes en el algoritmo de identificación son los picos negativos o caídas de voltajes que se acerquen al nivel de referencia, ya que causan distorsión en el espacio de tiempo (en muestras) donde se identifican los vehículos. Estas caídas de voltaje en los casos reales son muy frecuentes, por lo que vamos a ver la solución implementada.
+
+# Señal de Camioneta pre-modificación 
+
+Camioneta sin modificación:
+Foto
+
+Se puede observar como la camioneta marca dos picos de gran medida hacia abajo causando discontinuidad con la silueta de este. Este fenómeno es debido a la presencia de los vidrios del vehículo, ya que el infrarrojo no detecta la distancia con el vidrio, si no que este es desviado y atravesado por causas de reflexión y refracción con el vidrio, por lo que distorsiona la silueta mostrando una medida de distancia falsa con la superficie.
+
+Silueta de la Camioneta:
+Foto
+
+En la historia de la señal en 20 segundos se puede observar la caída de potencial que tuvo el pico al atravesar los vidrios.
+Foto
+
+También se puede observar que el valor pico de voltaje que presenta la camioneta esta aproximadamente en 2.7v.
+
+Señal filtrada por los sensores:
+Foto
+
+Histograma de la señal filtrada por los sensores:
+Foto
+
+Detección de camioneta:
+Foto
+
+Histograma de la Camioneta:
+Foto
+
+# Señal de Camioneta post-modificación
+
+Camioneta modificada:
+Foto
+
+La modificación realizada fue recubrir la silueta superior del vehiculo con una superficie que reflejara mejor el infrarrojo, por lo que se recubrió de un papel blanco y así obtener una silueta digital captada por el infrarrojo mas precisa del vehículo.
+
+Silueta de la Camioneta:
+Foto
+
+La silueta de la camioneta es mucho mas apreciable ahora, ya que el infrarrojo detecta con mucha mas precisión.
+
+En la historia de la señal en 20 segundos se observa como disminuyo en gran escala la magnitud de la caída de voltaje, presentando una señal mas cercana a lo real.
+Foto
+
+También se puede observar ahora con mas claridad que el valor pico de voltaje que presenta la camioneta esta aproximadamente en 2.7v.
+
+Señal filtrada por los sensores:
+Foto
+
+Histograma de la señal filtrada por los sensores:
+Foto
+
+Detección de camioneta:
+Foto
+
+La huella digital de la camioneta presente por el histograma se observa de una manera mas clara ahora.
+
+Histograma de la Camioneta:
+Foto
+
+# Señal de Carro pre-modificación 
+
+# Señal de Carro post-modificación
+
+
