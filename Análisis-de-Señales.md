@@ -202,6 +202,6 @@ Foto
 
 Los sensores digitales detectan si hay algún objeto interrumpiendo la señal entre el foto-diodo y el foto-transistor. Si esto ocurre se produce una diferencia de potencial, por lo que al detectar algún cambio en la referencia de potencial fija entre ellos se detectara el paso de un vehículo.
 
-
+link: vídeo de detección de vehículo
 
 
