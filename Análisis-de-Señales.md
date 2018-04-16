@@ -269,6 +269,8 @@ Los sensores ultrasonidos se encuentran en la cima de la pendiente para poder ca
 
 La señal captada por el ultrasonido es pre-procesada en el microcontrolador y este envía por serial una constante, la cual si es dividida entre 4.2 obtenemos distancia. De esta forma obtenemos a que distancia se encuentran los vehículos del ultra sonido y así determinamos la cola. Entre mas cerca sen encuentren los vehículos de este hay mayor cola. Por lo que se determino 4 niveles de cola, ya que podían haber máximo por espacio 4 vehículos.
 
+Link: Video de cola
+
 # Señales captadas por los sensores digitales:
 
 * Montaje de los sensores digitales:
