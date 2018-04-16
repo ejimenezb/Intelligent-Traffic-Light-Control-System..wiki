@@ -51,6 +51,8 @@ Se presenta una interfaz para el efectivo de seguridad de vialidad que se encont
 
 ## Ejecucion del proyecto
 
+**Maqueta de intersección**
 ![Maqueta de intersección](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/wiki_Inicio/Maqueta/IMAG1202.jpg)
 
+**Interfaz de vialidad**
 ![Interfaz de vialidad](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/Interfaz/Modo%20automatico/edo10auto.png)
