@@ -11,9 +11,6 @@ Luego de efectuar este procedimiento, el encargado deberá volver a colocar el m
 **Estado Neutro**
 ![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/Interfaz/Modo%20manual/ON/Estado%20Neutro/neutro.png)
 
-**Estado Neutro**
-![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./tree/master/Imagenes_Proyecto/Interfaz/Modo%20manual/OFF)
-
 **Estado de Apagado de ambos semáforos**
 ![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/Interfaz/Modo%20manual/ON/Estado%2000/edo00.png)
 
