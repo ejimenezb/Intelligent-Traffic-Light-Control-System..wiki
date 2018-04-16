@@ -1,5 +1,6 @@
 # Intelligent Traffic Light Control System.
 ![Intersección de semáforos inteligentes](link de foto)
+[[/Imagenes_Proyecto/wiki_Inicio/Foto_Semaforo/Semaforo.JPG]]
 
 ## Intelligent Traffic System (ITS)
 
