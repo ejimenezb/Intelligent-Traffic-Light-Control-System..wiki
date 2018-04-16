@@ -1,7 +1,7 @@
 ## Señal captada por los infrarrojos
 Los infrarrojos se encuentran a una distancia de 12cm con respecto al piso, esto con el fin de encontrarnos en la zona de mayor variación de voltaje de los mismos y así poder observar fácilmente variaciones de voltaje donde se puedan identificar, por estos picos de voltaje, a los vehículos que han pasado. Por otro lado se pueden hacer perfiles de la superficie de los vehículos que están pasando y así visualizar la silueta del mismo. 
 
-Foto de curva de calibracion
+Foto de curva de calibración
 
 Se puede observar en la curva, marcado con color azul, el rango de voltajes y distancias respectivas usadas para el análisis de las señales. Se presenta la pendiente mas inclinada por lo que varia en gran escala el voltaje en pequeñas distancias.
 
@@ -66,7 +66,7 @@ Foto
 En la historia de la señal en 20 segundos se puede observar la caída de potencial que tuvo el pico al atravesar los vidrios.
 Foto
 
-También se puede observar que el valor pico de voltaje que presenta la camioneta esta aproximadamente en 2.7v.
+También se puede observar que el valor pico de voltaje que presenta la camioneta esta aproximadamente en 2.8v.
 
 Señal filtrada por los sensores:
 Foto
@@ -95,7 +95,7 @@ La silueta de la camioneta es mucho mas apreciable ahora, ya que el infrarrojo d
 En la historia de la señal en 20 segundos se observa como disminuyo en gran escala la magnitud de la caída de voltaje, presentando una señal mas cercana a lo real.
 Foto
 
-También se puede observar ahora con mas claridad que el valor pico de voltaje que presenta la camioneta esta aproximadamente en 2.7v.
+También se puede observar ahora con mas claridad que el valor pico de voltaje que presenta la camioneta esta aproximadamente en 2.7v al realizar la modificacion.
 
 Señal filtrada por los sensores:
 Foto
@@ -111,8 +111,64 @@ La huella digital de la camioneta presente por el histograma se observa de una m
 Histograma de la Camioneta:
 Foto
 
+A continuación manera análoga se realiza el mismo análisis con el carro y obteniendo lo siguiente:
+
 # Señal de Carro pre-modificación 
+
+Carro sin modificación:
+Foto
+
+Silueta del Carro:
+Foto
+
+En la historia de la señal en 20 segundos se puede observar la caída de potencial que tuvo el pico al atravesar los vidrios.
+Foto
+
+Se puede observar que el valor pico de voltaje que presenta la camioneta esta aproximadamente en 2.7v.
+
+Señal filtrada por los sensores:
+Foto
+
+Histograma de la señal filtrada por los sensores:
+Foto
+
+Detección de camioneta:
+Foto
+
+Histograma de la Camioneta:
+Foto
+
 
 # Señal de Carro post-modificación
 
+Carro modificado:
+Foto
 
+Silueta del Carro:
+Foto
+
+La modificación realizada fue recubrir la silueta superior del vehiculo con una superficie que reflejara mejor el infrarrojo, por lo que se recubrió de un papel blanco y así obtener una silueta digital captada por el infrarrojo mas precisa del vehículo.
+
+Silueta del Carro:
+Foto
+
+La silueta del Carro es mucho mas apreciable ahora, ya que el infrarrojo detecta con mucha mas precisión.
+
+En la historia de la señal en 20 segundos se observa como disminuyo en gran escala la magnitud de la caída de voltaje, presentando una señal mas cercana a lo real.
+Foto
+
+También se puede observar ahora con mas claridad que el valor pico de voltaje que presenta la camioneta esta aproximadamente en 2.5v al realizar la modificación.
+
+Señal filtrada por los sensores:
+Foto
+
+Histograma de la señal filtrada por los sensores:
+Foto
+
+Detección de carro:
+Foto
+
+La huella digital del carro presente por el histograma se observa de una manera mas clara ahora.
+
+Histograma del carro:
+Foto
