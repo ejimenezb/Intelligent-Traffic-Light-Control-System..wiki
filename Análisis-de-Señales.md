@@ -113,6 +113,11 @@ Secuencia: carro, camioneta, carro, camioneta, carro.
 
 En color rojo se marca el voltaje de referencia de los carros y en color verde el de las camionetas.
 
+Vídeo de identificación de un camión sin modificacion: 
+Link: Video de identificacion de camion
+
+[Carpeta de imágenes del camión](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./tree/master/Imagenes_Proyecto/Analisis%20de%20se%C3%B1ales/Camion)
+
 ## Señal de Camioneta pre-modificación 
 
 * Camioneta sin modificación:
