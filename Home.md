@@ -1,7 +1,6 @@
 # Intelligent Traffic Light Control System.
 ![Intersección de semáforos inteligentes](link de foto)
-[[/Imagenes_Proyecto/wiki_Inicio/Foto_Semaforo/Semaforo.JPG]]
-
+![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/Analisis%20de%20ruido/Ruido.png)
 ## Intelligent Traffic System (ITS)
 
 El congestionamiento vehicular es un problema que afecta a una enorme cantidad de comunidades y muchas veces es por ineficiencia en la distribución de los tiempos de semáforos, ya que estos no se adaptan a los cambios de tráfico, sino que funcionan independientemente. Con una red inteligente de sensores para el control de tráfico se propone aliviar este conflicto optimizando el tiempo y control de los semáforos en base a los datos adquiridos constantemente sobre el flujo de vehículos en la vía.
