@@ -1,6 +1,20 @@
 # Intelligent Traffic Light Control System.
 ![Intersección de semáforos inteligentes](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/wiki_Inicio/Foto_Semaforo/Semaforo.jpg)
 
+## Contenido:
+
+* [Intelligent Traffic System (ITS)](#intelligent-traffic-system-(ITS))
+
+* [Intersección de Semáforos inteligentes](#intersección-de-semáforos-inteligentes)
+
+* [Intersección de Semáforos inteligentes a escala](#intersección-de-semáforos-inteligentes-a-escala)
+
+* [Osciloscopio digital](#osciloscopio-digital)
+
+* [Interfaz gráfica para controlador de trafico en la estación](#interfaz-gráfica-para-controlador-de-trafico-en-la-estación)
+
+* [Ejecución del proyecto](#ejecución-del-proyecto)
+
 ## Intelligent Traffic System (ITS)
 
 El congestionamiento vehicular es un problema que afecta a una enorme cantidad de comunidades y muchas veces es por ineficiencia en la distribución de los tiempos de semáforos, ya que estos no se adaptan a los cambios de tráfico, sino que funcionan independientemente. Con una red inteligente de sensores para el control de tráfico se propone aliviar este conflicto optimizando el tiempo y control de los semáforos en base a los datos adquiridos constantemente sobre el flujo de vehículos en la vía.
@@ -49,7 +63,7 @@ Se realiza una herramienta digital para poder visualizar y analizar las señales
 ## Interfaz gráfica para controlador de trafico en la estación
 Se presenta una interfaz para el efectivo de seguridad de vialidad que se encontrara presente en la estación, desde donde podrá interceder en los semáforos al momento de ser necesario. Esta interfaz presentara el tiempo de cada semáforo de la intersección, cantidad de carros transcurridos y una variante de la cola presente en el semáforo que este en rojo. En el caso de una emergencia de algún agente de seguridad, este efectivo se vera en la obligación de habilitar las vías mas cortas para llegar a la emergencia de una forma mas optima y eficiente. 
 
-## Ejecucion del proyecto
+## Ejecución del proyecto
 
 **Maqueta de intersección**
 ![Maqueta de intersección](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/wiki_Inicio/Maqueta/IMAG1202.jpg)
