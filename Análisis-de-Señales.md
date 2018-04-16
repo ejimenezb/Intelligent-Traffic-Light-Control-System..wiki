@@ -56,6 +56,16 @@ El histograma de cada vehículo presenta su huella digital respectiva.
 ## Análisis y medidas realizadas en casos reales:
 Comenzamos resaltando que unas de las debilidades presentes en el algoritmo de identificación son los picos negativos o caídas de voltajes que se acerquen al nivel de referencia, ya que causan distorsión en el espacio de tiempo (en muestras) donde se identifican los vehículos. Estas caídas de voltaje en los casos reales son muy frecuentes, por lo que vamos a ver la solución implementada.
 
+Señal de paso de vehículos con picos:
+Foto
+
+La secuencia fue: camioneta, carro, carro, camioneta.
+
+Por la gran cantidad de muestras visualmente no se puede apreciar la separación entre ellas, pero si se pueden observar las caídas de voltajes. Por otro lado podemos ver otra secuencia y apreciar las diferencia de voltajes entre las marcas de carros y camionetas:
+Foto
+
+Secuencia: carro, camioneta, carro, camioneta, carro.
+
 # Señal de Camioneta pre-modificación 
 Camioneta sin modificación:
 Foto
