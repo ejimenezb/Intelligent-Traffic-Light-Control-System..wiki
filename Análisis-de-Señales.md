@@ -1,3 +1,25 @@
+# Contenido:
+
+* [Señales captadas por los infrarrojos](#señales-captadas-por-los-infrarrojos)
+
+* [Caso Ideal](#caso-ideal)
+
+* [Identificación de Vehículos en la gráfica](#identificación-de-vehículos-en-la-gráfica)
+
+* [Análisis y medidas realizadas en casos reales](#análisis-y-medidas-realizadas-en-casos-reales)
+
+* [Señal de Camioneta pre-modificación ](#señal-de-Camioneta-pre-modificación )
+
+* [Señal de Camioneta post-modificación](#señal-de-camioneta-post-modificación)
+
+* [Señal de Carro pre-modificación](#señal-de-carro-pre-modificación)
+
+* [Señal de Carro post-modificación](#señal-de-carro-post-modificación)
+
+* [Señales captadas por los ultrasonidos](#señales-captadas-por-los-ultrasonidos)
+
+* [Señales captadas por los sensores digitales](#señales-captadas-por-los-sensores-digitales)
+
 # Señales captadas por los infrarrojos
 
 El periodo de muestreo es de 10ms, ya que tiempo de paso del vehículo por el infrarrojo es muy corto y este necesita ser muestreado en una gran cantidad de puntos si se quiere percibir su silueta.
@@ -286,4 +308,4 @@ Los sensores digitales detectan si hay algún objeto interrumpiendo la señal en
 
 link: vídeo de detección de vehículo
 
-
+Regresar a [Contenido](#contenido)
