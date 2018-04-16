@@ -22,3 +22,5 @@ Análisis temporal y frecuencial:
 
 Análisis temporal y frecuencial:
 ![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/Analisis%20de%20ruido/fourier%20intrinseco.png)
+
+Regresar a [Contenido](#contenido)
