@@ -38,4 +38,5 @@ De esa forma están distribuidos los 12 bits de información. Podemos observar q
 
 En nuestro caso se implementaron 4 sensores analógicos y dos sensores digitales por lo que solo usamos un par de 8 bits disponibles.
 
+Regresar a [Contenido](#contenido)
  
