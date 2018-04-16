@@ -15,3 +15,25 @@ LLENAR
 * Circuito de acondicionamiento de los sensores digitales:
 
 LLENAR
+
+## Maqueta de intersección
+
+**Recreación de una intersección de vialidad a pequeña escala**
+
+![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/wiki_Inicio/Maqueta/IMAG1202.jpg)
+
+![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/wiki_Inicio/Maqueta/IMAG1208.jpg)
+
+![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/wiki_Inicio/Maqueta/IMAG1209.jpg)
+
+![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/wiki_Inicio/Maqueta/IMAG1205.jpg)
+
+![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/wiki_Inicio/Maqueta/IMAG1206.jpg)
+
+![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/wiki_Inicio/Maqueta/IMAG1207.jpg)
+
+![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/wiki_Inicio/Maqueta/IMAG1208.jpg)
+
+![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/wiki_Inicio/Maqueta/IMAG1209.jpg)
+
+![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/wiki_Inicio/Maqueta/IMAG1210.jpg)
