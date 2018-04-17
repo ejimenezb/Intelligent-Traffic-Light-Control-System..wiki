@@ -10,8 +10,7 @@
 
 # Sistema de control implementado por flujo de vehículos y nivel de cola:
 
-Foto de la explicación con una tabla
-[]()
+![](https://github.com/ejimenezb/Intelligent-Traffic-Light-Control-System./blob/master/Imagenes_Proyecto/Algoritmo%20de%20control/Sistema%20de%20control/Sist_control.png)
 
 # Maquina de estados de los semáforos:
 En modo manual la maquina de estados comienza en el "Estado Neutro".
